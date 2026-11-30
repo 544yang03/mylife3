@@ -26,3 +26,7 @@ body{font-family:Inter,'Noto Sans KR','Malgun Gothic',sans-serif;background:var(
 .field-hint{display:block;color:var(--muted);font-size:10px;line-height:1.5;margin-top:8px}.finance-repeat-days{margin-top:2px}.finance-repeat-days .weekday-checks{gap:6px}.finance-repeat-days .weekday-checks label{padding:6px 9px}.text-btn[data-occurrence-date]{font-size:12px}
 /* Desktop fit-to-screen mode: keep the active dashboard visible without page scrolling */
 @media(min-width:900px){html,body{height:100%;overflow:hidden}.app-shell{height:100vh;min-height:0;overflow:hidden}.main{height:100vh;max-height:100vh;overflow:hidden;display:flex;flex-direction:column;padding-bottom:10px}.topbar{flex:0 0 auto;margin-bottom:12px}.page{flex:1 1 auto;min-height:0;transform-origin:top left;overflow:visible}.page.active{display:block}.timeline-wrap{overflow:hidden}.table-wrap{overflow:hidden}.modal-backdrop{overflow:auto}.modal{max-height:calc(100vh - 40px)}}
+
+
+/* Readability update: keep normal font sizes and allow page scrolling on desktop */
+@media(min-width:900px){html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}.app-shell{height:auto;min-height:100vh;overflow:visible}.main{height:auto;min-height:100vh;max-height:none;overflow:visible;display:block;padding-bottom:32px}.page{transform:none!important;width:100%!important;height:auto!important;min-height:0;overflow:visible}.page.active{display:block}.timeline-wrap{overflow:auto}.table-wrap{overflow-x:auto;overflow-y:visible}}
